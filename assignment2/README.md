@@ -2,6 +2,10 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Deployment
+
+The app is deployed at: [https://assignment-2-beige-one.vercel.app/](https://assignment-2-beige-one.vercel.app/)
+
 ## Available Scripts
 
 In the project directory, you can run:
