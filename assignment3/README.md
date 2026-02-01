@@ -1,4 +1,4 @@
-# Assignment 3 — Shoe Store (React + useState)
+# Assignment 3 — Shoe Store
 
 Quick start:
 
@@ -10,3 +10,6 @@ Notes:
 - The app uses `useState` in `App.jsx` to manage the shopping cart state.
 - Add/increase/decrease item quantity from the cart. Total updates automatically.
 - Replace or add images in `src/data.js` as desired.
+
+## Deployment
+The app is deployed at: [https://assignment3-omega-two.vercel.app/](https://assignment3-omega-two.vercel.app/)
